@@ -28,7 +28,7 @@ I am someone who loves dancing, enjoys playing games, and likes meeting new peop
 ### Projects
 | Task | Activity Title | Status |
 | :--- | :--- | :--- |
-| **Midterm Lab Task 1** | [Resume Writing Using HTML](LabTask1/test.md) | ![Done](https://img.shields.io/badge/Done-991B1B?style=for-the-badge) |
+| **Midterm Lab Task 1** | [Resume Writing Using HTML]2025_Acer_Commercial_Default_3840x2400.jpg| ![Done](https://img.shields.io/badge/Done-991B1B?style=for-the-badge) |
 | **Midterm Lab Task 2** | [Using Tables and Lists in HTML](#) *(Update link when ready)* | ![In Progress](https://img.shields.io/badge/In_Progress-7F1D1D?style=for-the-badge) |
 
 <br/>
