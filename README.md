@@ -11,21 +11,21 @@
 <br/>
 
 > **Welcome to my GitHub repository! I’m Julius Andrei M. Minoncia.**  
-> Welcome to my **Web Development Portfolio**! This portfolio showcases my WS101 laboratory activities and exercises, highlighting the knowledge and skills I have gained throughout the course. It demonstrates my understanding of web development, data organization, and information management while reflecting my learning progress, creativity, and practical application of the lessons discussed in class.
+> Welcome to my **Web Development Portfolio**! This portfolio showcases my **Intermediate Programming** laboratory activities and exercises, highlighting the knowledge and skills I have gained throughout the course. It demonstrates my understanding of web development, data organization, and information management while reflecting my learning progress, creativity, and practical application of the lessons discussed in class.
 
 ---
 
-### 🔴 About Me
+###  About Me
 I am someone who loves dancing, enjoys playing games, and likes meeting new people and making friends. I enjoy having fun, connecting with others, and creating memorable experiences along the way.
 
-### 🔴 What I Believe In
+###  What I Believe In
 * **No Man is an Island**
 * **Cherish all moments in Life**
 * **Every little blessing counts.**
 
 ---
 
-### 🔴 Projects
+### Projects
 | Task | Activity Title | Status |
 | :--- | :--- | :--- |
 | **Midterm Lab Task 1** | [Resume Writing Using HTML](LabTask1/test.md) | ![Done](https://img.shields.io/badge/Done-991B1B?style=for-the-badge) |
